@@ -5592,6 +5592,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TCI Job Finder](https://tcijobfinder.com) `https://tcijobfinder.com/api/mcp`
   [![TCI Job Finder MCP connector](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.tcijobfinder/tci-job-finder)
   🔓 - Search current job vacancies in the Turks and Caicos Islands, with links to the job page and the official advert.
+- [Tendik](https://tendik.ru/api-mcp) `https://tendik.ru/mcp`
+  [![Tendik MCP connector](https://glama.ai/mcp/connectors/ru.tendik/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.tendik/mcp)
+  🔓 - Search Russian public & commercial tenders (44-FZ, 223-FZ, 615-PP, GIS Torgi, ETPs), RNP checks, customer payment discipline, tender docs, and OKPD2 prices (28 tools; unauthenticated `tools/list`, OAuth 2.1 at `https://tendik.ru/mcp/oauth` or API key for `tools/call`, npm bridge `tendik-mcp`).
 - [TerraLab MCP](https://terra-lab.ai/mcp) `https://mcp.terra-lab.ai/mcp`
   [![TerraLab MCP connector](https://glama.ai/mcp/connectors/ai.terra-lab/terralab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.terra-lab/terralab)
   🔓 - Extract open map data, convert GIS files and coordinates, and retrieve elevation and French cadastral parcels.
